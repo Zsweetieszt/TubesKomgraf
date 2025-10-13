@@ -1,12 +1,46 @@
-[gd_scene load_steps=2 format=3 uid="uid://2jnayay8fv7m"]
+[gd_scene load_steps=6 format=3 uid="uid://2jnayay8fv7m"]
 
 [ext_resource type="Script" uid="uid://ds8jehoyvxwif" path="res://Scripts/Welcome.cs" id="1_058be"]
+[ext_resource type="Texture2D" uid="uid://dhhs0mh3t1ei3" path="res://Assets/background.jpg" id="2_eujoe"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eujoe"]
+bg_color = Color(0.980392, 0.768627, 0.00392157, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xr8u3"]
+bg_color = Color(0.580392, 0.12549, 0.0745098, 1)
+border_width_left = 20
+border_width_top = 7
+border_width_right = 20
+border_width_bottom = 7
+border_color = Color(0.576471, 0.141176, 0.0745098, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_84npv"]
+bg_color = Color(0.560784, 0.129412, 0.0705882, 1)
+border_width_left = 20
+border_width_top = 7
+border_width_right = 20
+border_width_bottom = 7
+border_color = Color(0.533333, 0.109804, 0.0588235, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
 
 [node name="Welcome" type="Control"]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_top = 2.0
+offset_bottom = 2.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_058be")
@@ -20,6 +54,11 @@ anchor_bottom = 1.0
 layout_mode = 2
 alignment = 1
 
+[node name="Background" type="Sprite2D" parent="MarginContainer/VBoxContainer"]
+position = Vector2(639, 364)
+scale = Vector2(0.667708, 0.67963)
+texture = ExtResource("2_eujoe")
+
 [node name="Title" type="Label" parent="MarginContainer/VBoxContainer"]
 layout_mode = 2
 text = "Hello World"
@@ -30,35 +69,53 @@ vertical_alignment = 1
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
+theme_override_font_sizes/font_size = 24
+theme_override_styles/hover = SubResource("StyleBoxFlat_eujoe")
+theme_override_styles/normal = SubResource("StyleBoxFlat_xr8u3")
 text = "Karya 1"
 
 [node name="BtnKarya2" type="Button" parent="MarginContainer/VBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
+theme_override_font_sizes/font_size = 24
+theme_override_styles/hover = SubResource("StyleBoxFlat_eujoe")
+theme_override_styles/normal = SubResource("StyleBoxFlat_84npv")
 text = "Karya 2"
 
 [node name="BtnKarya3" type="Button" parent="MarginContainer/VBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
+theme_override_font_sizes/font_size = 24
+theme_override_styles/hover = SubResource("StyleBoxFlat_eujoe")
+theme_override_styles/normal = SubResource("StyleBoxFlat_84npv")
 text = "Karya 3"
 
 [node name="BtnAbout" type="Button" parent="MarginContainer/VBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 24
+theme_override_styles/hover = SubResource("StyleBoxFlat_eujoe")
+theme_override_styles/normal = SubResource("StyleBoxFlat_84npv")
 text = "About"
 
 [node name="BtnGuide" type="Button" parent="MarginContainer/VBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
+theme_override_font_sizes/font_size = 24
+theme_override_styles/hover = SubResource("StyleBoxFlat_eujoe")
+theme_override_styles/normal = SubResource("StyleBoxFlat_84npv")
 text = "Guide"
 
 [node name="BtnExit" type="Button" parent="MarginContainer/VBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
+theme_override_font_sizes/font_size = 24
+theme_override_styles/hover = SubResource("StyleBoxFlat_eujoe")
+theme_override_styles/normal = SubResource("StyleBoxFlat_84npv")
 text = "Exit"
 
 [node name="Label" type="Label" parent="MarginContainer/VBoxContainer"]

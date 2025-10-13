@@ -1,7 +1,7 @@
 [gd_scene load_steps=3 format=3 uid="uid://bi12s11cu2d5t"]
 
-[ext_resource type="Script" path="res://Scripts/Karya1.cs" id="1_s751k"]
-[ext_resource type="Script" path="res://Scripts/BackBtn.cs" id="2_4qp7f"]
+[ext_resource type="Script" uid="uid://wctuxoqoa1qf" path="res://Scripts/Karya1.cs" id="1_s751k"]
+[ext_resource type="Script" uid="uid://ckhsiwrwb1o3l" path="res://Scripts/BackBtn.cs" id="2_4qp7f"]
 
 [node name="Node2D" type="Node2D"]
 script = ExtResource("1_s751k")
